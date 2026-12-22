@@ -1,6 +1,6 @@
 {
   "name": "@enhanced-dom/jest",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Helpers for jest testing",
   "repository": "https://github.com/enhanced-dom/jest.git",
   "type": "module",
@@ -21,20 +21,20 @@
   "license": "MIT",
   "dependencies": {
     "@testing-library/dom": "^10.4.2",
-    "@testing-library/jest-dom": "^7.0.1",
+    "@testing-library/jest-dom": "^8.0.0",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
     "jest-environment-node": "^30.5.2",
-    "linkedom": "^0.18.13",
+    "linkedom": "^0.18.15",
     "@types/jest": "^30.0.0",
     "babel-jest": "^30.5.2",
-    "ts-jest": "^29.4.14"
+    "ts-jest": "^29.4.15"
   },
   "devDependencies": {
-    "@enhanced-dom/build": "^0.3.2",
-    "@enhanced-dom/lint": "^0.4.2",
-    "@enhanced-dom/claude": "^0.3.1",
-    "@types/node": "^22.20.5"
+    "@enhanced-dom/build": "^0.3.4",
+    "@enhanced-dom/lint": "^0.4.3",
+    "@enhanced-dom/claude": "^0.3.2",
+    "@types/node": "^22.20.8"
   },
   "overrides": {
     "js-yaml": "^4.3.2"
